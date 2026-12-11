@@ -1705,5 +1705,12 @@
     "sample_urls": [
       "https://remoteharness.app"
     ]
+  },
+  "agboss.dev": {
+    "first_seen": "2026-12-11T17:41:05.481420+00:00",
+    "mention_count": 2,
+    "sample_urls": [
+      "https://agboss.dev"
+    ]
   }
 }
