@@ -270,12 +270,13 @@
   },
   "discord.gg": {
     "first_seen": "2026-07-01T06:29:11.554605+00:00",
-    "mention_count": 5,
+    "mention_count": 7,
     "sample_urls": [
       "https://discord.gg/ysC2prTGD",
       "https://discord.gg/AjMxmq3wrb",
       "https://discord.gg/QR7SARHRxK",
-      "https://discord.gg/VseNN9BdDc"
+      "https://discord.gg/VseNN9BdDc",
+      "https://discord.gg/JUuqgZZWH"
     ]
   },
   "anthropic.com": {
@@ -1711,6 +1712,13 @@
     "mention_count": 2,
     "sample_urls": [
       "https://agboss.dev"
+    ]
+  },
+  "omna.dev": {
+    "first_seen": "2026-12-31T09:01:02.981635+00:00",
+    "mention_count": 2,
+    "sample_urls": [
+      "https://omna.dev/guardians"
     ]
   }
 }
